@@ -1,45 +1,89 @@
 {
-  "generated_at": "2026-12-03T14:52:13.011Z",
+  "generated_at": "2026-12-05T14:52:41.381Z",
   "observed_source": "Open-Meteo (open-meteo.com, CC BY 4.0) recent analysis; not bought through Telegraph",
   "summary": {
     "decisions_total": 8,
-    "decisions_judged": 4,
-    "decisions_pending": 4,
-    "decisions_correct": 4,
+    "decisions_judged": 8,
+    "decisions_pending": 0,
+    "decisions_correct": 8,
     "accuracy": 1,
-    "cost_per_correct_decision_usd": 0.038,
-    "cost_per_useful_alert_usd": 0.035,
-    "median_hours_of_warning": null,
-    "forecast_windows_scored": 21,
-    "sample_size_note": "Small sample (4 judged decisions, 21 forecast windows). Treat these numbers as early indications, not proof."
+    "cost_per_correct_decision_usd": 0.028,
+    "cost_per_useful_alert_usd": 0.023,
+    "median_hours_of_warning": 65,
+    "forecast_windows_scored": 31,
+    "sample_size_note": "Small sample (8 judged decisions, 31 forecast windows). Treat these numbers as early indications, not proof."
   },
   "by_horizon": {
     "24h": {
-      "samples": 0,
-      "mean_abs_error_mm": null,
-      "rain_no_rain_hit_rate": 0.67,
-      "rain_call_samples": 3
+      "samples": 1,
+      "mean_abs_error_mm": 0,
+      "rain_no_rain_hit_rate": 0.8,
+      "rain_call_samples": 5
     },
     "48h": {
       "samples": 2,
       "mean_abs_error_mm": 0.1,
-      "rain_no_rain_hit_rate": 0.75,
-      "rain_call_samples": 4
+      "rain_no_rain_hit_rate": 0.8,
+      "rain_call_samples": 5
     },
     "72h": {
       "samples": 2,
       "mean_abs_error_mm": 0.4,
-      "rain_no_rain_hit_rate": 0.75,
-      "rain_call_samples": 4
+      "rain_no_rain_hit_rate": 0.5,
+      "rain_call_samples": 6
     },
     "120h": {
-      "samples": 4,
-      "mean_abs_error_mm": 5.9,
-      "rain_no_rain_hit_rate": 0.7,
-      "rain_call_samples": 10
+      "samples": 5,
+      "mean_abs_error_mm": 5.8,
+      "rain_no_rain_hit_rate": 0.5,
+      "rain_call_samples": 14
     }
   },
   "judged": [
+    {
+      "id": "wk_0533ac45dc",
+      "mode": "live",
+      "location": "Ibadan, Nigeria",
+      "activity": "field_work",
+      "verdict": "WAIT",
+      "hindsight_verdict": "WAIT",
+      "correct": true,
+      "cost_usd": 0.04,
+      "warning_hours": 64
+    },
+    {
+      "id": "wk_514156b5f8",
+      "mode": "live",
+      "location": "Ibadan, Nigeria",
+      "activity": "field_work",
+      "verdict": "WAIT",
+      "hindsight_verdict": "WAIT",
+      "correct": true,
+      "cost_usd": 0,
+      "warning_hours": 69
+    },
+    {
+      "id": "wk_58f78da4ed",
+      "mode": "live",
+      "location": "Ibadan, Nigeria",
+      "activity": "field_work",
+      "verdict": "WAIT",
+      "hindsight_verdict": "WAIT",
+      "correct": true,
+      "cost_usd": 0.01,
+      "warning_hours": null
+    },
+    {
+      "id": "wk_6ff5f049e5",
+      "mode": "live",
+      "location": "Ibadan, Nigeria",
+      "activity": "field_work",
+      "verdict": "WAIT",
+      "hindsight_verdict": "WAIT",
+      "correct": true,
+      "cost_usd": 0.02,
+      "warning_hours": 65
+    },
     {
       "id": "wk_a2a084af34",
       "mode": "live",
@@ -87,6 +131,16 @@
   ],
   "forecasts": [
     {
+      "location": "Ibadan, Nigeria",
+      "start": "2026-11-24",
+      "window_hours": 120,
+      "forecast_mm": 1.6,
+      "forecast_pop": null,
+      "observed_mm": 6.9,
+      "abs_err_mm": 5.3,
+      "rain_call_correct": false
+    },
+    {
       "location": "Kano, Nigeria",
       "start": "2026-11-24",
       "window_hours": 120,
@@ -104,6 +158,15 @@
       "forecast_pop": null,
       "observed_mm": 1,
       "abs_err_mm": 7.1,
+      "rain_call_correct": false
+    },
+    {
+      "location": "Ibadan, Nigeria",
+      "start": "2026-11-24",
+      "window_hours": 120,
+      "forecast_mm": null,
+      "forecast_pop": 0,
+      "observed_mm": 6.9,
       "rain_call_correct": false
     },
     {
@@ -143,6 +206,78 @@
       "observed_mm": 1,
       "abs_err_mm": 0.9,
       "rain_call_correct": true
+    },
+    {
+      "location": "Ibadan, Nigeria",
+      "start": "2026-11-24",
+      "window_hours": 24,
+      "forecast_mm": null,
+      "forecast_pop": 0,
+      "observed_mm": 0,
+      "rain_call_correct": true
+    },
+    {
+      "location": "Ibadan, Nigeria",
+      "start": "2026-11-24",
+      "window_hours": 48,
+      "forecast_mm": null,
+      "forecast_pop": 0,
+      "observed_mm": 0.7,
+      "rain_call_correct": true
+    },
+    {
+      "location": "Ibadan, Nigeria",
+      "start": "2026-11-24",
+      "window_hours": 72,
+      "forecast_mm": null,
+      "forecast_pop": 2,
+      "observed_mm": 2.3,
+      "rain_call_correct": false
+    },
+    {
+      "location": "Ibadan, Nigeria",
+      "start": "2026-11-24",
+      "window_hours": 120,
+      "forecast_mm": null,
+      "forecast_pop": 0,
+      "observed_mm": 6.9,
+      "rain_call_correct": false
+    },
+    {
+      "location": "Ibadan, Nigeria",
+      "start": "2026-11-24",
+      "window_hours": 120,
+      "forecast_mm": null,
+      "forecast_pop": null,
+      "observed_mm": 6.9
+    },
+    {
+      "location": "Ibadan, Nigeria",
+      "start": "2026-11-24",
+      "window_hours": 24,
+      "forecast_mm": 0,
+      "forecast_pop": 2,
+      "observed_mm": 0,
+      "abs_err_mm": 0,
+      "rain_call_correct": true
+    },
+    {
+      "location": "Ibadan, Nigeria",
+      "start": "2026-11-24",
+      "window_hours": 72,
+      "forecast_mm": null,
+      "forecast_pop": 0,
+      "observed_mm": 2.3,
+      "rain_call_correct": false
+    },
+    {
+      "location": "Ibadan, Nigeria",
+      "start": "2026-11-24",
+      "window_hours": 120,
+      "forecast_mm": null,
+      "forecast_pop": 21,
+      "observed_mm": 6.9,
+      "rain_call_correct": false
     },
     {
       "location": "Kano, Nigeria",
