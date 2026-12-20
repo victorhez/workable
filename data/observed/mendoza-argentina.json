@@ -1,188 +1,188 @@
 [
   {
-    "date": "2026-11-04",
-    "rain_mm": 3.8,
-    "tmax_c": 22.5,
-    "tmin_c": 11.4
-  },
-  {
-    "date": "2026-11-05",
-    "rain_mm": 0,
-    "tmax_c": 29.5,
-    "tmin_c": 14.2
-  },
-  {
-    "date": "2026-11-06",
-    "rain_mm": 1.2,
-    "tmax_c": 24.3,
-    "tmin_c": 11.5
-  },
-  {
-    "date": "2026-11-07",
-    "rain_mm": 3.7,
-    "tmax_c": 19.4,
-    "tmin_c": 9.2
-  },
-  {
-    "date": "2026-11-08",
-    "rain_mm": 0,
-    "tmax_c": 24.6,
-    "tmin_c": 9.7
-  },
-  {
-    "date": "2026-11-09",
-    "rain_mm": 0,
-    "tmax_c": 28.7,
-    "tmin_c": 14.1
-  },
-  {
-    "date": "2026-11-10",
-    "rain_mm": 0.3,
-    "tmax_c": 28.2,
-    "tmin_c": 18.4
-  },
-  {
-    "date": "2026-11-11",
-    "rain_mm": 0,
-    "tmax_c": 32.7,
-    "tmin_c": 17.9
-  },
-  {
-    "date": "2026-11-12",
-    "rain_mm": 0,
-    "tmax_c": 35.6,
-    "tmin_c": 20.6
-  },
-  {
-    "date": "2026-11-13",
-    "rain_mm": 0,
-    "tmax_c": 36.5,
-    "tmin_c": 24.8
-  },
-  {
-    "date": "2026-11-14",
-    "rain_mm": 1.3,
-    "tmax_c": 29.8,
-    "tmin_c": 19.9
-  },
-  {
-    "date": "2026-11-15",
-    "rain_mm": 0,
-    "tmax_c": 30.2,
-    "tmin_c": 18.2
-  },
-  {
-    "date": "2026-11-16",
-    "rain_mm": 0.7,
-    "tmax_c": 33.8,
-    "tmin_c": 17.4
-  },
-  {
-    "date": "2026-11-17",
-    "rain_mm": 2,
-    "tmax_c": 25,
-    "tmin_c": 15.5
-  },
-  {
-    "date": "2026-11-18",
-    "rain_mm": 0.2,
-    "tmax_c": 23.3,
-    "tmin_c": 15.8
-  },
-  {
     "date": "2026-11-19",
     "rain_mm": 0,
-    "tmax_c": 27.9,
-    "tmin_c": 15.9
+    "tmax_c": 28.2,
+    "tmin_c": 16.2
   },
   {
     "date": "2026-11-20",
     "rain_mm": 0.1,
-    "tmax_c": 24.4,
-    "tmin_c": 16.2
+    "tmax_c": 24.7,
+    "tmin_c": 16.5
   },
   {
     "date": "2026-11-21",
     "rain_mm": 0,
-    "tmax_c": 32.6,
-    "tmin_c": 15.6
+    "tmax_c": 32.9,
+    "tmin_c": 15.9
   },
   {
     "date": "2026-11-22",
     "rain_mm": 0,
-    "tmax_c": 27.1,
-    "tmin_c": 14.9
+    "tmax_c": 27.4,
+    "tmin_c": 15.2
   },
   {
     "date": "2026-11-23",
     "rain_mm": 0.2,
-    "tmax_c": 28.8,
-    "tmin_c": 17.3
+    "tmax_c": 29.1,
+    "tmin_c": 17.6
   },
   {
     "date": "2026-11-24",
     "rain_mm": 0.2,
-    "tmax_c": 25,
-    "tmin_c": 16.5
+    "tmax_c": 25.3,
+    "tmin_c": 16.8
   },
   {
     "date": "2026-11-25",
     "rain_mm": 0,
-    "tmax_c": 27.6,
-    "tmin_c": 16.5
+    "tmax_c": 27.9,
+    "tmin_c": 16.8
   },
   {
     "date": "2026-11-26",
     "rain_mm": 0.7,
-    "tmax_c": 27.4,
-    "tmin_c": 14.9
+    "tmax_c": 27.7,
+    "tmin_c": 15.2
   },
   {
     "date": "2026-11-27",
     "rain_mm": 0,
-    "tmax_c": 31.8,
-    "tmin_c": 18.2
+    "tmax_c": 32.1,
+    "tmin_c": 18.5
   },
   {
     "date": "2026-11-28",
     "rain_mm": 0.1,
-    "tmax_c": 31.7,
-    "tmin_c": 20
+    "tmax_c": 32,
+    "tmin_c": 20.3
   },
   {
     "date": "2026-11-29",
     "rain_mm": 0.2,
-    "tmax_c": 33.8,
-    "tmin_c": 20.2
+    "tmax_c": 34.1,
+    "tmin_c": 20.5
   },
   {
     "date": "2026-11-30",
     "rain_mm": 2.9,
-    "tmax_c": 30.3,
-    "tmin_c": 21
+    "tmax_c": 30.6,
+    "tmin_c": 21.3
   },
   {
     "date": "2026-12-01",
     "rain_mm": 0.7,
-    "tmax_c": 30,
-    "tmin_c": 19.1
+    "tmax_c": 30.3,
+    "tmin_c": 19.4
   },
   {
     "date": "2026-12-02",
     "rain_mm": 22.3,
-    "tmax_c": 24.3,
-    "tmin_c": 12.5
+    "tmax_c": 24.6,
+    "tmin_c": 12.8
   },
   {
     "date": "2026-12-03",
     "rain_mm": 0,
-    "tmax_c": 20.1,
-    "tmin_c": 11.6
+    "tmax_c": 20.4,
+    "tmin_c": 11.9
   },
   {
     "date": "2026-12-04",
     "rain_mm": 0,
-    "tmax_c": 23.3,
-    "tmin_c": 13.5
+    "tmax_c": 23.6,
+    "tmin_c": 13.8
+  },
+  {
+    "date": "2026-12-05",
+    "rain_mm": 0,
+    "tmax_c": 29.6,
+    "tmin_c": 16.4
+  },
+  {
+    "date": "2026-12-06",
+    "rain_mm": 0,
+    "tmax_c": 29.1,
+    "tmin_c": 17.7
+  },
+  {
+    "date": "2026-12-07",
+    "rain_mm": 1.4,
+    "tmax_c": 28.6,
+    "tmin_c": 19.6
+  },
+  {
+    "date": "2026-12-08",
+    "rain_mm": 17.1,
+    "tmax_c": 26.6,
+    "tmin_c": 18.2
+  },
+  {
+    "date": "2026-12-09",
+    "rain_mm": 1.4,
+    "tmax_c": 26,
+    "tmin_c": 15.7
+  },
+  {
+    "date": "2026-12-10",
+    "rain_mm": 8.6,
+    "tmax_c": 22.5,
+    "tmin_c": 16.4
+  },
+  {
+    "date": "2026-12-11",
+    "rain_mm": 3.3,
+    "tmax_c": 22.2,
+    "tmin_c": 15.9
+  },
+  {
+    "date": "2026-12-12",
+    "rain_mm": 0.8,
+    "tmax_c": 29.5,
+    "tmin_c": 15.7
+  },
+  {
+    "date": "2026-12-13",
+    "rain_mm": 2.1,
+    "tmax_c": 25.2,
+    "tmin_c": 16.5
+  },
+  {
+    "date": "2026-12-14",
+    "rain_mm": 0,
+    "tmax_c": 26.8,
+    "tmin_c": 15.8
+  },
+  {
+    "date": "2026-12-15",
+    "rain_mm": 0,
+    "tmax_c": 31.5,
+    "tmin_c": 16.7
+  },
+  {
+    "date": "2026-12-16",
+    "rain_mm": 0,
+    "tmax_c": 34.5,
+    "tmin_c": 21.5
+  },
+  {
+    "date": "2026-12-17",
+    "rain_mm": 0.3,
+    "tmax_c": 31.4,
+    "tmin_c": 21.5
+  },
+  {
+    "date": "2026-12-18",
+    "rain_mm": 0,
+    "tmax_c": 29.2,
+    "tmin_c": 21.8
+  },
+  {
+    "date": "2026-12-19",
+    "rain_mm": 1.2,
+    "tmax_c": 28.8,
+    "tmin_c": 20.3
   }
 ]

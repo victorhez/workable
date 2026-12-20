@@ -1,0 +1,238 @@
+{
+  "id": "wk_1d2ffb44ca",
+  "created_at": "2026-12-20T16:43:33.488Z",
+  "site": {
+    "id": "tamale",
+    "location": "Tamale, Ghana"
+  },
+  "input": {
+    "activity": "field_work",
+    "soil": "loamy_sand",
+    "initial_storage_frac": 1,
+    "failed_windows": 0,
+    "et_mm_day": 5.5,
+    "rules_version": 2,
+    "days": [
+      {
+        "date": "2026-12-20",
+        "rain_mm": null,
+        "pop_pct": 0,
+        "tmax_c": 34.8,
+        "tmin_c": 21.4,
+        "rain_quality": "estimated"
+      },
+      {
+        "date": "2026-12-21",
+        "rain_mm": null,
+        "pop_pct": 0,
+        "tmax_c": 35.7,
+        "tmin_c": 21.4,
+        "rain_quality": "estimated"
+      },
+      {
+        "date": "2026-12-22",
+        "rain_mm": null,
+        "pop_pct": 0,
+        "tmax_c": 35.9,
+        "tmin_c": 21.4,
+        "rain_quality": "estimated"
+      },
+      {
+        "date": "2026-12-23",
+        "rain_mm": null,
+        "pop_pct": 0,
+        "tmax_c": 36.4,
+        "tmin_c": 21.4,
+        "rain_quality": "estimated"
+      },
+      {
+        "date": "2026-12-24",
+        "rain_mm": null,
+        "pop_pct": 0,
+        "tmax_c": 36.4,
+        "tmin_c": 21.4,
+        "rain_quality": "estimated"
+      }
+    ]
+  },
+  "decision": {
+    "verdict": "GO",
+    "wait_days": null,
+    "reasons": [
+      "Soil is workable today and no significant rain is forecast in the next 48 h."
+    ],
+    "would_change": "Any day with 2 mm or more in the next 2 days.",
+    "confidence": "medium",
+    "days_to_workable": 0,
+    "path": [
+      {
+        "date": "2026-12-20",
+        "rain_mm": 0,
+        "estimated": true,
+        "quality": "estimated",
+        "storage_mm": 29.5,
+        "workable": true
+      },
+      {
+        "date": "2026-12-21",
+        "rain_mm": 0,
+        "estimated": true,
+        "quality": "estimated",
+        "storage_mm": 24,
+        "workable": true
+      },
+      {
+        "date": "2026-12-22",
+        "rain_mm": 0,
+        "estimated": true,
+        "quality": "estimated",
+        "storage_mm": 18.5,
+        "workable": true
+      },
+      {
+        "date": "2026-12-23",
+        "rain_mm": 0,
+        "estimated": true,
+        "quality": "estimated",
+        "storage_mm": 13,
+        "workable": true
+      },
+      {
+        "date": "2026-12-24",
+        "rain_mm": 0,
+        "estimated": true,
+        "quality": "estimated",
+        "storage_mm": 7.5,
+        "workable": true
+      }
+    ],
+    "config_version": "0.2.0-placeholder",
+    "flags": [
+      "rain_mm_estimated_from_probability"
+    ]
+  },
+  "forecast": {
+    "location": "Tamale, Ghana",
+    "bought_at": "2026-12-20T16:40:30.608Z",
+    "windows": [
+      {
+        "window_hours": 24,
+        "receipt_id": "9a88c6eb-c033-4d94-84d8-6f4a8dd7cad1",
+        "cost_usd": 0.01,
+        "parsed": {
+          "temp_max_c": 34.8,
+          "temp_min_c": 21.4,
+          "pop_pct": 0,
+          "rain_mm": null,
+          "condition": "Clear sky",
+          "from_text": [],
+          "sources": [],
+          "text": null
+        },
+        "miner_label": "Pinpoint Weather (id 6195)"
+      },
+      {
+        "window_hours": 48,
+        "receipt_id": "d9cbbdff-f980-4788-9afe-fcede3a0c040",
+        "cost_usd": 0.01,
+        "parsed": {
+          "temp_max_c": 35.7,
+          "temp_min_c": 21.4,
+          "pop_pct": 0,
+          "rain_mm": null,
+          "condition": "Clear sky",
+          "from_text": [],
+          "sources": [],
+          "text": null
+        },
+        "miner_label": "Pinpoint Weather (id 6195)"
+      },
+      {
+        "window_hours": 72,
+        "receipt_id": "bcc6f944-be92-4d9b-97dc-af06cb198760",
+        "cost_usd": 0.01,
+        "parsed": {
+          "temp_max_c": 35.9,
+          "temp_min_c": 21.4,
+          "pop_pct": 0,
+          "rain_mm": null,
+          "condition": "Clear sky",
+          "from_text": [],
+          "sources": [],
+          "text": null
+        },
+        "miner_label": "Pinpoint Weather (id 6195)"
+      },
+      {
+        "window_hours": 120,
+        "receipt_id": "6a79370a-72da-4af7-a31f-d8a7f7cbb515",
+        "cost_usd": 0.01,
+        "parsed": {
+          "temp_max_c": 36.4,
+          "temp_min_c": 21.4,
+          "pop_pct": 0,
+          "rain_mm": null,
+          "condition": "Clear sky",
+          "from_text": [],
+          "sources": [],
+          "text": null
+        },
+        "miner_label": "Pinpoint Weather (id 6195)"
+      }
+    ],
+    "days": [
+      {
+        "date": "2026-12-20",
+        "rain_mm": null,
+        "pop_pct": 0,
+        "tmax_c": 34.8,
+        "tmin_c": 21.4,
+        "derived": "window 0-24h",
+        "rain_quality": "estimated"
+      },
+      {
+        "date": "2026-12-21",
+        "rain_mm": null,
+        "pop_pct": 0,
+        "tmax_c": 35.7,
+        "tmin_c": 21.4,
+        "derived": "window 24-48h",
+        "rain_quality": "estimated"
+      },
+      {
+        "date": "2026-12-22",
+        "rain_mm": null,
+        "pop_pct": 0,
+        "tmax_c": 35.9,
+        "tmin_c": 21.4,
+        "derived": "window 48-72h",
+        "rain_quality": "estimated"
+      },
+      {
+        "date": "2026-12-23",
+        "rain_mm": null,
+        "pop_pct": 0,
+        "tmax_c": 36.4,
+        "tmin_c": 21.4,
+        "derived": "window 72-120h spread evenly over 2 days",
+        "rain_quality": "estimated"
+      },
+      {
+        "date": "2026-12-24",
+        "rain_mm": null,
+        "pop_pct": 0,
+        "tmax_c": 36.4,
+        "tmin_c": 21.4,
+        "derived": "window 72-120h spread evenly over 2 days",
+        "rain_quality": "estimated"
+      }
+    ],
+    "cost_usd": 0.04,
+    "notes": [
+      "Some windows gave no rain amount; the engine estimates it from the rain probability."
+    ]
+  },
+  "cost_usd": 0.04,
+  "outcome_date": "2026-12-24",
+  "mode": "live"
+}

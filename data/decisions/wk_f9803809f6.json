@@ -1,0 +1,238 @@
+{
+  "id": "wk_f9803809f6",
+  "created_at": "2026-12-20T16:36:51.017Z",
+  "site": {
+    "id": "kano",
+    "location": "Kano, Nigeria"
+  },
+  "input": {
+    "activity": "field_work",
+    "soil": "loamy_sand",
+    "initial_storage_frac": 1,
+    "failed_windows": 0,
+    "et_mm_day": 6,
+    "rules_version": 2,
+    "days": [
+      {
+        "date": "2026-12-20",
+        "rain_mm": null,
+        "pop_pct": 0,
+        "tmax_c": 30.4,
+        "tmin_c": 15.2,
+        "rain_quality": "estimated"
+      },
+      {
+        "date": "2026-12-21",
+        "rain_mm": null,
+        "pop_pct": 0,
+        "tmax_c": 30.8,
+        "tmin_c": 15.2,
+        "rain_quality": "estimated"
+      },
+      {
+        "date": "2026-12-22",
+        "rain_mm": null,
+        "pop_pct": 0,
+        "tmax_c": 31.7,
+        "tmin_c": 15.2,
+        "rain_quality": "estimated"
+      },
+      {
+        "date": "2026-12-23",
+        "rain_mm": null,
+        "pop_pct": 0,
+        "tmax_c": 32.4,
+        "tmin_c": 15.2,
+        "rain_quality": "estimated"
+      },
+      {
+        "date": "2026-12-24",
+        "rain_mm": null,
+        "pop_pct": 0,
+        "tmax_c": 32.4,
+        "tmin_c": 15.2,
+        "rain_quality": "estimated"
+      }
+    ]
+  },
+  "decision": {
+    "verdict": "GO",
+    "wait_days": null,
+    "reasons": [
+      "Soil is workable today and no significant rain is forecast in the next 48 h."
+    ],
+    "would_change": "Any day with 2 mm or more in the next 2 days.",
+    "confidence": "medium",
+    "days_to_workable": 0,
+    "path": [
+      {
+        "date": "2026-12-20",
+        "rain_mm": 0,
+        "estimated": true,
+        "quality": "estimated",
+        "storage_mm": 29,
+        "workable": true
+      },
+      {
+        "date": "2026-12-21",
+        "rain_mm": 0,
+        "estimated": true,
+        "quality": "estimated",
+        "storage_mm": 23,
+        "workable": true
+      },
+      {
+        "date": "2026-12-22",
+        "rain_mm": 0,
+        "estimated": true,
+        "quality": "estimated",
+        "storage_mm": 17,
+        "workable": true
+      },
+      {
+        "date": "2026-12-23",
+        "rain_mm": 0,
+        "estimated": true,
+        "quality": "estimated",
+        "storage_mm": 11,
+        "workable": true
+      },
+      {
+        "date": "2026-12-24",
+        "rain_mm": 0,
+        "estimated": true,
+        "quality": "estimated",
+        "storage_mm": 5,
+        "workable": true
+      }
+    ],
+    "config_version": "0.2.0-placeholder",
+    "flags": [
+      "rain_mm_estimated_from_probability"
+    ]
+  },
+  "forecast": {
+    "location": "Kano, Nigeria",
+    "bought_at": "2026-12-20T16:36:23.349Z",
+    "windows": [
+      {
+        "window_hours": 24,
+        "receipt_id": "3cc0bd63-1c2f-49fd-ad31-068f1161d9cc",
+        "cost_usd": 0.01,
+        "parsed": {
+          "temp_max_c": 30.4,
+          "temp_min_c": 15.2,
+          "pop_pct": 0,
+          "rain_mm": null,
+          "condition": "Clear sky",
+          "from_text": [],
+          "sources": [],
+          "text": null
+        },
+        "miner_label": "Pinpoint Weather (id 6195)"
+      },
+      {
+        "window_hours": 48,
+        "receipt_id": "be2285b2-bc15-4069-a3e1-66a604c6dabd",
+        "cost_usd": 0.01,
+        "parsed": {
+          "temp_max_c": 30.8,
+          "temp_min_c": 15.2,
+          "pop_pct": 0,
+          "rain_mm": null,
+          "condition": "Clear sky",
+          "from_text": [],
+          "sources": [],
+          "text": null
+        },
+        "miner_label": "Pinpoint Weather (id 6195)"
+      },
+      {
+        "window_hours": 72,
+        "receipt_id": "46ae5037-df2a-475c-a1b5-ee4f97b4dcd2",
+        "cost_usd": 0.01,
+        "parsed": {
+          "temp_max_c": 31.7,
+          "temp_min_c": 15.2,
+          "pop_pct": 0,
+          "rain_mm": null,
+          "condition": "Clear sky",
+          "from_text": [],
+          "sources": [],
+          "text": null
+        },
+        "miner_label": "Pinpoint Weather (id 6195)"
+      },
+      {
+        "window_hours": 120,
+        "receipt_id": "1e10e5eb-2f0f-4592-ac59-79e790929658",
+        "cost_usd": 0.01,
+        "parsed": {
+          "temp_max_c": 32.4,
+          "temp_min_c": 15.2,
+          "pop_pct": 0,
+          "rain_mm": null,
+          "condition": "Clear sky",
+          "from_text": [],
+          "sources": [],
+          "text": null
+        },
+        "miner_label": "Pinpoint Weather (id 6195)"
+      }
+    ],
+    "days": [
+      {
+        "date": "2026-12-20",
+        "rain_mm": null,
+        "pop_pct": 0,
+        "tmax_c": 30.4,
+        "tmin_c": 15.2,
+        "derived": "window 0-24h",
+        "rain_quality": "estimated"
+      },
+      {
+        "date": "2026-12-21",
+        "rain_mm": null,
+        "pop_pct": 0,
+        "tmax_c": 30.8,
+        "tmin_c": 15.2,
+        "derived": "window 24-48h",
+        "rain_quality": "estimated"
+      },
+      {
+        "date": "2026-12-22",
+        "rain_mm": null,
+        "pop_pct": 0,
+        "tmax_c": 31.7,
+        "tmin_c": 15.2,
+        "derived": "window 48-72h",
+        "rain_quality": "estimated"
+      },
+      {
+        "date": "2026-12-23",
+        "rain_mm": null,
+        "pop_pct": 0,
+        "tmax_c": 32.4,
+        "tmin_c": 15.2,
+        "derived": "window 72-120h spread evenly over 2 days",
+        "rain_quality": "estimated"
+      },
+      {
+        "date": "2026-12-24",
+        "rain_mm": null,
+        "pop_pct": 0,
+        "tmax_c": 32.4,
+        "tmin_c": 15.2,
+        "derived": "window 72-120h spread evenly over 2 days",
+        "rain_quality": "estimated"
+      }
+    ],
+    "cost_usd": 0.04,
+    "notes": [
+      "Some windows gave no rain amount; the engine estimates it from the rain probability."
+    ]
+  },
+  "cost_usd": 0.04,
+  "outcome_date": "2026-12-24",
+  "mode": "live"
+}

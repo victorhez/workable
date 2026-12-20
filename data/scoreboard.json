@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-05T14:52:41.381Z",
+  "generated_at": "2026-12-20T16:52:35.177Z",
   "observed_source": "Open-Meteo (open-meteo.com, CC BY 4.0) recent analysis; not bought through Telegraph",
   "summary": {
-    "decisions_total": 8,
+    "decisions_total": 13,
     "decisions_judged": 8,
-    "decisions_pending": 0,
+    "decisions_pending": 5,
     "decisions_correct": 8,
     "accuracy": 1,
     "cost_per_correct_decision_usd": 0.028,

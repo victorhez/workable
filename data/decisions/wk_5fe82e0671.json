@@ -1,0 +1,223 @@
+{
+  "id": "wk_5fe82e0671",
+  "created_at": "2026-12-20T16:36:23.343Z",
+  "site": {
+    "id": "ibadan",
+    "location": "Ibadan, Nigeria"
+  },
+  "input": {
+    "activity": "harvest",
+    "soil": "sandy_loam",
+    "initial_storage_frac": 1,
+    "failed_windows": 2,
+    "et_mm_day": 4.5,
+    "rules_version": 2,
+    "days": [
+      {
+        "date": "2026-12-20",
+        "rain_mm": null,
+        "pop_pct": 0,
+        "tmax_c": 34.9,
+        "tmin_c": 22.2,
+        "rain_quality": "estimated"
+      },
+      {
+        "date": "2026-12-21",
+        "rain_mm": null,
+        "pop_pct": 0,
+        "tmax_c": 34.9,
+        "tmin_c": 22.2,
+        "rain_quality": "estimated"
+      },
+      {
+        "date": "2026-12-22",
+        "rain_mm": null,
+        "pop_pct": 0,
+        "tmax_c": 34.9,
+        "tmin_c": 22.2,
+        "rain_quality": "estimated"
+      },
+      {
+        "date": "2026-12-23",
+        "rain_mm": null,
+        "pop_pct": 14,
+        "tmax_c": 34.9,
+        "tmin_c": 22.2,
+        "rain_quality": "estimated"
+      },
+      {
+        "date": "2026-12-24",
+        "rain_mm": null,
+        "pop_pct": 14,
+        "tmax_c": 34.9,
+        "tmin_c": 22.2,
+        "rain_quality": "estimated"
+      }
+    ]
+  },
+  "decision": {
+    "verdict": "GO",
+    "wait_days": null,
+    "reasons": [
+      "3 consecutive dry days are forecast from today.",
+      "Some rain amounts are estimated, so treat this GO as provisional and check again closer to the day."
+    ],
+    "would_change": "A run of 3 days each under 2 mm.",
+    "confidence": "low",
+    "days_to_workable": 0,
+    "path": [
+      {
+        "date": "2026-12-20",
+        "rain_mm": 0,
+        "estimated": true,
+        "quality": "estimated",
+        "storage_mm": 40.5,
+        "workable": true
+      },
+      {
+        "date": "2026-12-21",
+        "rain_mm": 0,
+        "estimated": true,
+        "quality": "estimated",
+        "storage_mm": 36,
+        "workable": true
+      },
+      {
+        "date": "2026-12-22",
+        "rain_mm": 0,
+        "estimated": true,
+        "quality": "estimated",
+        "storage_mm": 31.5,
+        "workable": true
+      },
+      {
+        "date": "2026-12-23",
+        "rain_mm": 1.4,
+        "estimated": true,
+        "quality": "estimated",
+        "storage_mm": 28.4,
+        "workable": true
+      },
+      {
+        "date": "2026-12-24",
+        "rain_mm": 1.4,
+        "estimated": true,
+        "quality": "estimated",
+        "storage_mm": 25.3,
+        "workable": true
+      }
+    ],
+    "config_version": "0.2.0-placeholder",
+    "flags": [
+      "rain_mm_estimated_from_probability",
+      "failed_purchases"
+    ]
+  },
+  "forecast": {
+    "location": "Ibadan, Nigeria",
+    "bought_at": "2026-12-20T16:25:37.617Z",
+    "windows": [
+      {
+        "window_hours": 24,
+        "receipt_id": null,
+        "cost_usd": null,
+        "parsed": null,
+        "error": "MCP error -32001: Request timed out"
+      },
+      {
+        "window_hours": 48,
+        "receipt_id": null,
+        "cost_usd": null,
+        "parsed": null,
+        "error": "MCP error -32001: Request timed out"
+      },
+      {
+        "window_hours": 72,
+        "receipt_id": "1cb8329b-7d47-4c92-a342-d644f5e56a85",
+        "cost_usd": 0.01,
+        "parsed": {
+          "temp_max_c": 34.9,
+          "temp_min_c": 22.2,
+          "pop_pct": 0,
+          "rain_mm": null,
+          "condition": "Clear sky, with fog at times",
+          "from_text": [],
+          "sources": [],
+          "text": null
+        },
+        "miner_label": "Pinpoint Weather (id 6195)"
+      },
+      {
+        "window_hours": 120,
+        "receipt_id": "2b3e1b78-a2f6-48e6-93f4-5e7df5ad4d39",
+        "cost_usd": 0.01,
+        "parsed": {
+          "temp_max_c": 34.9,
+          "temp_min_c": 22.2,
+          "pop_pct": 14,
+          "rain_mm": null,
+          "condition": "Clear sky, with fog at times",
+          "from_text": [],
+          "sources": [],
+          "text": null
+        },
+        "miner_label": "Pinpoint Weather (id 6195)"
+      }
+    ],
+    "days": [
+      {
+        "date": "2026-12-20",
+        "rain_mm": null,
+        "pop_pct": 0,
+        "tmax_c": 34.9,
+        "tmin_c": 22.2,
+        "derived": "window 0-72h spread evenly over 3 days",
+        "rain_quality": "estimated"
+      },
+      {
+        "date": "2026-12-21",
+        "rain_mm": null,
+        "pop_pct": 0,
+        "tmax_c": 34.9,
+        "tmin_c": 22.2,
+        "derived": "window 0-72h spread evenly over 3 days",
+        "rain_quality": "estimated"
+      },
+      {
+        "date": "2026-12-22",
+        "rain_mm": null,
+        "pop_pct": 0,
+        "tmax_c": 34.9,
+        "tmin_c": 22.2,
+        "derived": "window 0-72h spread evenly over 3 days",
+        "rain_quality": "estimated"
+      },
+      {
+        "date": "2026-12-23",
+        "rain_mm": null,
+        "pop_pct": 14,
+        "tmax_c": 34.9,
+        "tmin_c": 22.2,
+        "derived": "window 72-120h spread evenly over 2 days",
+        "rain_quality": "estimated"
+      },
+      {
+        "date": "2026-12-24",
+        "rain_mm": null,
+        "pop_pct": 14,
+        "tmax_c": 34.9,
+        "tmin_c": 22.2,
+        "derived": "window 72-120h spread evenly over 2 days",
+        "rain_quality": "estimated"
+      }
+    ],
+    "cost_usd": 0.02,
+    "notes": [
+      "2 window purchase(s) failed: 24h, 48h. Confidence lowered.",
+      "Some windows gave no rain amount; the engine estimates it from the rain probability."
+    ]
+  },
+  "cost_usd": 0.02,
+  "outcome_date": "2026-12-24",
+  "mode": "live"
+}
