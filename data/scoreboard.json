@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-23T19:36:27.881Z",
+  "generated_at": "2026-12-24T17:09:21.744Z",
   "observed_source": "Open-Meteo (open-meteo.com, CC BY 4.0) recent analysis; not bought through Telegraph",
   "summary": {
     "decisions_total": 13,
-    "decisions_judged": 10,
-    "decisions_pending": 3,
-    "decisions_correct": 9,
-    "accuracy": 0.9,
-    "cost_per_correct_decision_usd": 0.029,
-    "cost_per_useful_alert_usd": 0.026,
+    "decisions_judged": 5,
+    "decisions_pending": 8,
+    "decisions_correct": 5,
+    "accuracy": 1,
+    "cost_per_correct_decision_usd": 0.018,
+    "cost_per_useful_alert_usd": 0.018,
     "median_hours_of_warning": 65,
-    "forecast_windows_scored": 42,
-    "sample_size_note": "Small sample (10 judged decisions, 42 forecast windows). Treat these numbers as early indications, not proof."
+    "forecast_windows_scored": 16,
+    "sample_size_note": "Small sample (5 judged decisions, 16 forecast windows). Treat these numbers as early indications, not proof."
   },
   "by_horizon": {
     "24h": {
       "samples": 1,
       "mean_abs_error_mm": 0,
-      "rain_no_rain_hit_rate": 0.88,
-      "rain_call_samples": 8
+      "rain_no_rain_hit_rate": 1,
+      "rain_call_samples": 4
     },
     "48h": {
-      "samples": 2,
-      "mean_abs_error_mm": 0.1,
-      "rain_no_rain_hit_rate": 0.89,
-      "rain_call_samples": 9
+      "samples": 0,
+      "mean_abs_error_mm": null,
+      "rain_no_rain_hit_rate": 1,
+      "rain_call_samples": 3
     },
     "72h": {
-      "samples": 2,
-      "mean_abs_error_mm": 0.4,
-      "rain_no_rain_hit_rate": 0.7,
-      "rain_call_samples": 10
+      "samples": 0,
+      "mean_abs_error_mm": null,
+      "rain_no_rain_hit_rate": 0.5,
+      "rain_call_samples": 4
     },
     "120h": {
-      "samples": 5,
-      "mean_abs_error_mm": 5.8,
-      "rain_no_rain_hit_rate": 0.5,
-      "rain_call_samples": 14
+      "samples": 1,
+      "mean_abs_error_mm": 5.3,
+      "rain_no_rain_hit_rate": 0,
+      "rain_call_samples": 4
     }
   },
   "judged": [
@@ -94,61 +94,6 @@
       "correct": true,
       "cost_usd": 0.02,
       "warning_hours": 65
-    },
-    {
-      "id": "wk_a2a084af34",
-      "mode": "live",
-      "location": "Kano, Nigeria",
-      "activity": "harvest",
-      "verdict": "GO",
-      "hindsight_verdict": "GO",
-      "correct": true,
-      "cost_usd": 0.04,
-      "warning_hours": null
-    },
-    {
-      "id": "wk_aaebca0bde",
-      "mode": "live",
-      "location": "Nairobi, Kenya",
-      "activity": "field_work",
-      "verdict": "AVOID",
-      "hindsight_verdict": "WAIT",
-      "correct": false,
-      "cost_usd": 0.02,
-      "warning_hours": null
-    },
-    {
-      "id": "wk_adf9acd8ec",
-      "mode": "live",
-      "location": "Mendoza, Argentina",
-      "activity": "mine",
-      "verdict": "GO",
-      "hindsight_verdict": "GO",
-      "correct": true,
-      "cost_usd": 0.04,
-      "warning_hours": null
-    },
-    {
-      "id": "wk_ce282a262f",
-      "mode": "live",
-      "location": "Ames, Iowa, USA",
-      "activity": "field_work",
-      "verdict": "WAIT",
-      "hindsight_verdict": "WAIT",
-      "correct": true,
-      "cost_usd": 0.03,
-      "warning_hours": null
-    },
-    {
-      "id": "wk_eb12bab503",
-      "mode": "live",
-      "location": "Nairobi, Kenya",
-      "activity": "plant",
-      "verdict": "WAIT",
-      "hindsight_verdict": "WAIT",
-      "correct": true,
-      "cost_usd": 0.04,
-      "warning_hours": null
     }
   ],
   "forecasts": [
@@ -163,26 +108,6 @@
       "rain_call_correct": false
     },
     {
-      "location": "Kano, Nigeria",
-      "start": "2026-11-24",
-      "window_hours": 120,
-      "forecast_mm": 0,
-      "forecast_pop": 0,
-      "observed_mm": 0,
-      "abs_err_mm": 0,
-      "rain_call_correct": true
-    },
-    {
-      "location": "Mendoza, Argentina",
-      "start": "2026-11-24",
-      "window_hours": 120,
-      "forecast_mm": 8.1,
-      "forecast_pop": null,
-      "observed_mm": 1,
-      "abs_err_mm": 7.1,
-      "rain_call_correct": false
-    },
-    {
       "location": "Ibadan, Nigeria",
       "start": "2026-11-24",
       "window_hours": 120,
@@ -190,44 +115,6 @@
       "forecast_pop": 0,
       "observed_mm": 6.9,
       "rain_call_correct": false
-    },
-    {
-      "location": "Kano, Nigeria",
-      "start": "2026-11-24",
-      "window_hours": 120,
-      "forecast_mm": null,
-      "forecast_pop": 0,
-      "observed_mm": 0,
-      "rain_call_correct": true
-    },
-    {
-      "location": "Nairobi, Kenya",
-      "start": "2026-11-24",
-      "window_hours": 120,
-      "forecast_mm": 0.1,
-      "forecast_pop": null,
-      "observed_mm": 15.6,
-      "abs_err_mm": 15.5,
-      "rain_call_correct": false
-    },
-    {
-      "location": "Ames, Iowa, USA",
-      "start": "2026-11-24",
-      "window_hours": 120,
-      "forecast_mm": null,
-      "forecast_pop": 2,
-      "observed_mm": 0,
-      "rain_call_correct": true
-    },
-    {
-      "location": "Mendoza, Argentina",
-      "start": "2026-11-24",
-      "window_hours": 120,
-      "forecast_mm": 0.1,
-      "forecast_pop": 25,
-      "observed_mm": 1,
-      "abs_err_mm": 0.9,
-      "rain_call_correct": true
     },
     {
       "location": "Ibadan, Nigeria",
@@ -354,190 +241,6 @@
       "forecast_pop": 21,
       "observed_mm": 6.9,
       "rain_call_correct": false
-    },
-    {
-      "location": "Kano, Nigeria",
-      "start": "2026-11-24",
-      "window_hours": 24,
-      "forecast_mm": null,
-      "forecast_pop": 0,
-      "observed_mm": 0,
-      "rain_call_correct": true
-    },
-    {
-      "location": "Kano, Nigeria",
-      "start": "2026-11-24",
-      "window_hours": 48,
-      "forecast_mm": 0,
-      "forecast_pop": 0,
-      "observed_mm": 0,
-      "abs_err_mm": 0,
-      "rain_call_correct": true
-    },
-    {
-      "location": "Kano, Nigeria",
-      "start": "2026-11-24",
-      "window_hours": 72,
-      "forecast_mm": 0,
-      "forecast_pop": 0,
-      "observed_mm": 0,
-      "abs_err_mm": 0,
-      "rain_call_correct": true
-    },
-    {
-      "location": "Kano, Nigeria",
-      "start": "2026-11-24",
-      "window_hours": 120,
-      "forecast_mm": null,
-      "forecast_pop": 0,
-      "observed_mm": 0,
-      "rain_call_correct": true
-    },
-    {
-      "location": "Nairobi, Kenya",
-      "start": "2026-12-20",
-      "window_hours": 48,
-      "forecast_mm": null,
-      "forecast_pop": 57,
-      "observed_mm": 3.1,
-      "rain_call_correct": true
-    },
-    {
-      "location": "Nairobi, Kenya",
-      "start": "2026-12-20",
-      "window_hours": 72,
-      "forecast_mm": null,
-      "forecast_pop": 78,
-      "observed_mm": 3.6,
-      "rain_call_correct": true
-    },
-    {
-      "location": "Mendoza, Argentina",
-      "start": "2026-11-24",
-      "window_hours": 24,
-      "forecast_mm": null,
-      "forecast_pop": 19,
-      "observed_mm": 0.2,
-      "rain_call_correct": true
-    },
-    {
-      "location": "Mendoza, Argentina",
-      "start": "2026-11-24",
-      "window_hours": 48,
-      "forecast_mm": 0.1,
-      "forecast_pop": 19,
-      "observed_mm": 0.2,
-      "abs_err_mm": 0.1,
-      "rain_call_correct": true
-    },
-    {
-      "location": "Mendoza, Argentina",
-      "start": "2026-11-24",
-      "window_hours": 72,
-      "forecast_mm": 0.1,
-      "forecast_pop": 19,
-      "observed_mm": 0.9,
-      "abs_err_mm": 0.8,
-      "rain_call_correct": true
-    },
-    {
-      "location": "Mendoza, Argentina",
-      "start": "2026-11-24",
-      "window_hours": 120,
-      "forecast_mm": null,
-      "forecast_pop": 19,
-      "observed_mm": 1,
-      "rain_call_correct": true
-    },
-    {
-      "location": "Ames, Iowa, USA",
-      "start": "2026-11-24",
-      "window_hours": 48,
-      "forecast_mm": null,
-      "forecast_pop": 2,
-      "observed_mm": 0,
-      "rain_call_correct": true
-    },
-    {
-      "location": "Ames, Iowa, USA",
-      "start": "2026-11-24",
-      "window_hours": 72,
-      "forecast_mm": null,
-      "forecast_pop": 0,
-      "observed_mm": 0,
-      "rain_call_correct": true
-    },
-    {
-      "location": "Ames, Iowa, USA",
-      "start": "2026-11-24",
-      "window_hours": 120,
-      "forecast_mm": null,
-      "forecast_pop": 0,
-      "observed_mm": 0,
-      "rain_call_correct": true
-    },
-    {
-      "location": "Nairobi, Kenya",
-      "start": "2026-11-24",
-      "window_hours": 24,
-      "forecast_mm": null,
-      "forecast_pop": 49,
-      "observed_mm": 6.1,
-      "rain_call_correct": false
-    },
-    {
-      "location": "Nairobi, Kenya",
-      "start": "2026-11-24",
-      "window_hours": 48,
-      "forecast_mm": null,
-      "forecast_pop": 49,
-      "observed_mm": 10.7,
-      "rain_call_correct": false
-    },
-    {
-      "location": "Nairobi, Kenya",
-      "start": "2026-11-24",
-      "window_hours": 72,
-      "forecast_mm": null,
-      "forecast_pop": 49,
-      "observed_mm": 11.6,
-      "rain_call_correct": false
-    },
-    {
-      "location": "Nairobi, Kenya",
-      "start": "2026-11-24",
-      "window_hours": 120,
-      "forecast_mm": null,
-      "forecast_pop": 49,
-      "observed_mm": 15.6,
-      "rain_call_correct": false
-    },
-    {
-      "location": "Kano, Nigeria",
-      "start": "2026-12-20",
-      "window_hours": 24,
-      "forecast_mm": null,
-      "forecast_pop": 0,
-      "observed_mm": 0,
-      "rain_call_correct": true
-    },
-    {
-      "location": "Kano, Nigeria",
-      "start": "2026-12-20",
-      "window_hours": 48,
-      "forecast_mm": null,
-      "forecast_pop": 0,
-      "observed_mm": 0,
-      "rain_call_correct": true
-    },
-    {
-      "location": "Kano, Nigeria",
-      "start": "2026-12-20",
-      "window_hours": 72,
-      "forecast_mm": null,
-      "forecast_pop": 0,
-      "observed_mm": 0,
-      "rain_call_correct": true
     }
   ]
 }
