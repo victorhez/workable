@@ -1,19 +1,227 @@
 {
-  "generated_at": "2026-12-27T14:09:06.735Z",
+  "generated_at": "2026-12-28T14:35:55.927Z",
   "observed_source": "Open-Meteo (open-meteo.com, CC BY 4.0) recent analysis; not bought through Telegraph",
   "summary": {
     "decisions_total": 13,
-    "decisions_judged": 0,
-    "decisions_pending": 13,
-    "decisions_correct": 0,
-    "accuracy": null,
-    "cost_per_correct_decision_usd": null,
-    "cost_per_useful_alert_usd": null,
+    "decisions_judged": 5,
+    "decisions_pending": 8,
+    "decisions_correct": 4,
+    "accuracy": 0.8,
+    "cost_per_correct_decision_usd": 0.035,
+    "cost_per_useful_alert_usd": 0.04,
     "median_hours_of_warning": null,
-    "forecast_windows_scored": 0,
-    "sample_size_note": "Small sample (0 judged decisions, 0 forecast windows). Treat these numbers as early indications, not proof."
+    "forecast_windows_scored": 14,
+    "sample_size_note": "Small sample (5 judged decisions, 14 forecast windows). Treat these numbers as early indications, not proof."
   },
-  "by_horizon": {},
-  "judged": [],
-  "forecasts": []
+  "by_horizon": {
+    "24h": {
+      "samples": 0,
+      "mean_abs_error_mm": null,
+      "rain_no_rain_hit_rate": 1,
+      "rain_call_samples": 3
+    },
+    "48h": {
+      "samples": 0,
+      "mean_abs_error_mm": null,
+      "rain_no_rain_hit_rate": 1,
+      "rain_call_samples": 4
+    },
+    "72h": {
+      "samples": 0,
+      "mean_abs_error_mm": null,
+      "rain_no_rain_hit_rate": 1,
+      "rain_call_samples": 4
+    },
+    "120h": {
+      "samples": 0,
+      "mean_abs_error_mm": null,
+      "rain_no_rain_hit_rate": 1,
+      "rain_call_samples": 3
+    }
+  },
+  "judged": [
+    {
+      "id": "wk_0d27a94405",
+      "mode": "live",
+      "location": "Jos, Nigeria",
+      "activity": "harvest",
+      "verdict": "WAIT",
+      "hindsight_verdict": "WAIT",
+      "correct": true,
+      "cost_usd": 0.02,
+      "warning_hours": null
+    },
+    {
+      "id": "wk_1d2ffb44ca",
+      "mode": "live",
+      "location": "Tamale, Ghana",
+      "activity": "field_work",
+      "verdict": "GO",
+      "hindsight_verdict": "GO",
+      "correct": true,
+      "cost_usd": 0.04,
+      "warning_hours": null
+    },
+    {
+      "id": "wk_5fe82e0671",
+      "mode": "live",
+      "location": "Ibadan, Nigeria",
+      "activity": "harvest",
+      "verdict": "GO",
+      "hindsight_verdict": "GO",
+      "correct": true,
+      "cost_usd": 0.02,
+      "warning_hours": null
+    },
+    {
+      "id": "wk_aaebca0bde",
+      "mode": "live",
+      "location": "Nairobi, Kenya",
+      "activity": "field_work",
+      "verdict": "AVOID",
+      "hindsight_verdict": "WAIT",
+      "correct": false,
+      "cost_usd": 0.02,
+      "warning_hours": null
+    },
+    {
+      "id": "wk_f9803809f6",
+      "mode": "live",
+      "location": "Kano, Nigeria",
+      "activity": "field_work",
+      "verdict": "GO",
+      "hindsight_verdict": "GO",
+      "correct": true,
+      "cost_usd": 0.04,
+      "warning_hours": null
+    }
+  ],
+  "forecasts": [
+    {
+      "location": "Jos, Nigeria",
+      "start": "2026-12-20",
+      "window_hours": 24,
+      "forecast_mm": null,
+      "forecast_pop": 0,
+      "observed_mm": 0,
+      "rain_call_correct": true
+    },
+    {
+      "location": "Jos, Nigeria",
+      "start": "2026-12-20",
+      "window_hours": 48,
+      "forecast_mm": null,
+      "forecast_pop": 0,
+      "observed_mm": 0,
+      "rain_call_correct": true
+    },
+    {
+      "location": "Tamale, Ghana",
+      "start": "2026-12-20",
+      "window_hours": 24,
+      "forecast_mm": null,
+      "forecast_pop": 0,
+      "observed_mm": 0,
+      "rain_call_correct": true
+    },
+    {
+      "location": "Tamale, Ghana",
+      "start": "2026-12-20",
+      "window_hours": 48,
+      "forecast_mm": null,
+      "forecast_pop": 0,
+      "observed_mm": 0,
+      "rain_call_correct": true
+    },
+    {
+      "location": "Tamale, Ghana",
+      "start": "2026-12-20",
+      "window_hours": 72,
+      "forecast_mm": null,
+      "forecast_pop": 0,
+      "observed_mm": 0,
+      "rain_call_correct": true
+    },
+    {
+      "location": "Tamale, Ghana",
+      "start": "2026-12-20",
+      "window_hours": 120,
+      "forecast_mm": null,
+      "forecast_pop": 0,
+      "observed_mm": 0,
+      "rain_call_correct": true
+    },
+    {
+      "location": "Ibadan, Nigeria",
+      "start": "2026-12-20",
+      "window_hours": 72,
+      "forecast_mm": null,
+      "forecast_pop": 0,
+      "observed_mm": 0,
+      "rain_call_correct": true
+    },
+    {
+      "location": "Ibadan, Nigeria",
+      "start": "2026-12-20",
+      "window_hours": 120,
+      "forecast_mm": null,
+      "forecast_pop": 14,
+      "observed_mm": 0.2,
+      "rain_call_correct": true
+    },
+    {
+      "location": "Nairobi, Kenya",
+      "start": "2026-12-20",
+      "window_hours": 48,
+      "forecast_mm": null,
+      "forecast_pop": 57,
+      "observed_mm": 3.1,
+      "rain_call_correct": true
+    },
+    {
+      "location": "Nairobi, Kenya",
+      "start": "2026-12-20",
+      "window_hours": 72,
+      "forecast_mm": null,
+      "forecast_pop": 78,
+      "observed_mm": 3.6,
+      "rain_call_correct": true
+    },
+    {
+      "location": "Kano, Nigeria",
+      "start": "2026-12-20",
+      "window_hours": 24,
+      "forecast_mm": null,
+      "forecast_pop": 0,
+      "observed_mm": 0,
+      "rain_call_correct": true
+    },
+    {
+      "location": "Kano, Nigeria",
+      "start": "2026-12-20",
+      "window_hours": 48,
+      "forecast_mm": null,
+      "forecast_pop": 0,
+      "observed_mm": 0,
+      "rain_call_correct": true
+    },
+    {
+      "location": "Kano, Nigeria",
+      "start": "2026-12-20",
+      "window_hours": 72,
+      "forecast_mm": null,
+      "forecast_pop": 0,
+      "observed_mm": 0,
+      "rain_call_correct": true
+    },
+    {
+      "location": "Kano, Nigeria",
+      "start": "2026-12-20",
+      "window_hours": 120,
+      "forecast_mm": null,
+      "forecast_pop": 0,
+      "observed_mm": 0,
+      "rain_call_correct": true
+    }
+  ]
 }
